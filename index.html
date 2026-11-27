@@ -123,7 +123,7 @@
       <div class="reveal">
         <div class="info-title" data-i18n="info_name">Federico Fabrizio</div>
         <div class="info-role" data-i18n="info_role">Studente di informatica</div>
-        <p class="info-text muted" data-i18n="info_text">Frequento il quarto anno dell'ITIS Enrico Fermi di Roma, nell'articolazione informatica. Accanto allo studio seguo un corso di formazione artistica nel doppiaggio, e vedo in queste due passioni un legame naturale: la precisione e la disciplina del doppiaggio, con il lavoro su tempi, ritmo e ascolto, somigliano molto alla logica e alla struttura della programmazione. Questo mi rende versatile: unisco competenze tecniche a buone capacità comunicative ed espressive. Dal novembre 2026 inizierò anche un corso Cisco Introduction to Networks (ITN) e un corso Oracle di database.</p>
+        <p class="info-text muted" data-i18n="info_text">Frequento il quarto anno dell'ITIS Enrico Fermi di Roma, nell'articolazione informatica. Accanto allo studio seguo un corso di formazione artistica nel doppiaggio, e vedo in queste due passioni un legame naturale: la precisione e la disciplina del doppiaggio, con il lavoro su tempi, ritmo e ascolto, somigliano molto alla logica e alla struttura della programmazione. Questo mi rende versatile: unisco competenze tecniche a buone capacità comunicative ed espressive. Da novembre 2026 partecipo anche al percorso di Formazione Scuola-Lavoro «Hack The Future» con Oracle Academy: nel mio team sviluppo una webapp e mi occupo del backend in Python, con Git, GitHub e Supabase. Il percorso mi sta insegnando anche a lavorare in gruppo in un contesto professionale.</p>
 
         <div class="facts">
           <div class="fact">
@@ -239,33 +239,15 @@
 
           <div class="tl-item reveal">
             <div class="tl-meta">
-              <span class="tag next"><svg class="ico ico-xs"><use href="#i-calendar"/></svg><span data-i18n="tag_next">Prossimo</span></span>
-              <span class="date"><svg class="ico ico-xs"><use href="#i-calendar"/></svg><span data-i18n="cisco_date">Da novembre 2026</span></span>
+              <span class="tag"><svg class="ico ico-xs"><use href="#i-clock"/></svg><span data-i18n="tag_inprogress">In corso</span></span>
+              <span class="date"><svg class="ico ico-xs"><use href="#i-calendar"/></svg><span data-i18n="oracle_date">Novembre 2026 – maggio 2027</span></span>
             </div>
-            <h3 data-i18n="edu_cisco_title">Corso Cisco Introduction to Networks (ITN)</h3>
-            <div class="where"><svg class="ico ico-xs"><use href="#i-network"/></svg>Cisco Networking Academy · ITIS Enrico Fermi</div>
-            <p data-i18n="edu_cisco_text">Corso Cisco Networking Academy sulle basi delle reti e dell'infrastruttura informatica, avviato tramite la scuola.</p>
+            <h3 data-i18n="edu_oracle_title">Percorso FSL «Hack The Future» · Oracle Academy</h3>
+            <div class="where"><svg class="ico ico-xs"><use href="#i-database"/></svg><span data-i18n="oracle_where">Oracle Italia · Roma</span></div>
+            <p data-i18n="edu_oracle_text">Percorso di Formazione Scuola-Lavoro di 20 ore con Oracle Academy e Diversity Opportunity, sulla sfida «Tech for Change». Nel team 3, «Il coraggio di prendere posizione», sviluppiamo una webapp per il supporto tra pari contro la discriminazione. Mi occupo del backend con Python, Git, GitHub e Supabase. Il percorso mi ha insegnato anche a lavorare in gruppo in un contesto professionale.</p>
             <div class="progress-block">
               <div class="progress-head">
-                <span data-i18n="bar_cisco">Avanzamento del corso</span>
-                <span class="pct" id="pct-cisco">0%</span>
-              </div>
-              <div class="track"><div class="fill" id="fill-cisco"></div></div>
-              <div class="progress-meta" id="meta-cisco"></div>
-            </div>
-          </div>
-
-          <div class="tl-item reveal">
-            <div class="tl-meta">
-              <span class="tag next"><svg class="ico ico-xs"><use href="#i-calendar"/></svg><span data-i18n="tag_next">Prossimo</span></span>
-              <span class="date"><svg class="ico ico-xs"><use href="#i-calendar"/></svg><span data-i18n="oracle_date">Da novembre 2026</span></span>
-            </div>
-            <h3 data-i18n="edu_oracle_title">Corso Oracle Database Foundations</h3>
-            <div class="where"><svg class="ico ico-xs"><use href="#i-database"/></svg>Oracle Academy</div>
-            <p data-i18n="edu_oracle_text">Corso introduttivo ai fondamenti dei database relazionali, con qualifica finale.</p>
-            <div class="progress-block">
-              <div class="progress-head">
-                <span data-i18n="bar_oracle">Avanzamento del corso</span>
+                <span data-i18n="bar_oracle">Avanzamento del percorso</span>
                 <span class="pct" id="pct-oracle">0%</span>
               </div>
               <div class="track"><div class="fill" id="fill-oracle"></div></div>
@@ -385,8 +367,7 @@
 const PROGRESS = {
   school: { start: "2023-09-15", end: "2028-06-10" }, // inizio 1ª superiore → diploma giugno 2028
   voice:  { start: "2026-09-15", end: "2027-06-10" }, // inizio Anno 2 → fine giugno 2027
-  cisco:  { start: "2026-11-16", end: "2027-06-10" }, // inizio previsto novembre 2026 (fine da confermare)
-  oracle: { start: "2026-11-16", end: "2027-06-10" }  // inizio previsto novembre 2026 (fine da confermare)
+  oracle: { start: "2026-11-26", end: "2027-05-20" }  // percorso FSL: lancio 26 novembre 2026, presentazione finale 20 maggio 2027
 };
 
 /* =========================================================
@@ -404,7 +385,7 @@ const T = {
     cta_path: "Il mio percorso", cta_certs: "Vedi gli attestati", scroll: "Scorri",
     info_kicker: "Info", info_title: "Informazioni", info_name: "Federico Fabrizio",
     info_role: "Studente di informatica",
-    info_text: "Frequento il quarto anno dell'ITIS Enrico Fermi di Roma, nell'articolazione informatica. Accanto allo studio seguo un corso di formazione artistica nel doppiaggio, e vedo in queste due passioni un legame naturale: la precisione e la disciplina del doppiaggio, con il lavoro su tempi, ritmo e ascolto, somigliano molto alla logica e alla struttura della programmazione. Questo mi rende versatile: unisco competenze tecniche a buone capacità comunicative ed espressive. Dal novembre 2026 inizierò anche un corso Cisco Introduction to Networks (ITN) e un corso Oracle di database.",
+    info_text: "Frequento il quarto anno dell'ITIS Enrico Fermi di Roma, nell'articolazione informatica. Accanto allo studio seguo un corso di formazione artistica nel doppiaggio, e vedo in queste due passioni un legame naturale: la precisione e la disciplina del doppiaggio, con il lavoro su tempi, ritmo e ascolto, somigliano molto alla logica e alla struttura della programmazione. Questo mi rende versatile: unisco competenze tecniche a buone capacità comunicative ed espressive. Da novembre 2026 partecipo anche al percorso di Formazione Scuola-Lavoro «Hack The Future» con Oracle Academy: nel mio team sviluppo una webapp e mi occupo del backend in Python, con Git, GitHub e Supabase. Il percorso mi sta insegnando anche a lavorare in gruppo in un contesto professionale.",
     photo_placeholder: "Foto da inserire",
     fact_name: "Nome", fact_birth: "Data di nascita", fact_birth_val: "25 dicembre 2009",
     fact_city: "Città", fact_school: "Scuola", fact_year: "Anno", fact_year_val: "4° superiore",
@@ -423,14 +404,10 @@ const T = {
     edu_voice_where: "Voice Art · Roma, in presenza",
     course_link: "Vai al sito del corso",
     bar_voice: "Avanzamento del corso",
-    cisco_date: "Da novembre 2026",
-    edu_cisco_title: "Corso Cisco Introduction to Networks (ITN)",
-    edu_cisco_text: "Corso Cisco Networking Academy sulle basi delle reti e dell'infrastruttura informatica, avviato tramite la scuola.",
-    bar_cisco: "Avanzamento del corso",
-    oracle_date: "Da novembre 2026",
-    edu_oracle_title: "Corso Oracle Database Foundations",
-    edu_oracle_text: "Corso introduttivo ai fondamenti dei database relazionali, con qualifica finale.",
-    bar_oracle: "Avanzamento del corso",
+    oracle_date: "Novembre 2026 – maggio 2027", oracle_where: "Oracle Italia · Roma",
+    edu_oracle_title: "Percorso FSL «Hack The Future» · Oracle Academy",
+    edu_oracle_text: "Percorso di Formazione Scuola-Lavoro di 20 ore con Oracle Academy e Diversity Opportunity, sulla sfida «Tech for Change». Nel team 3, «Il coraggio di prendere posizione», sviluppiamo una webapp per il supporto tra pari contro la discriminazione. Mi occupo del backend con Python, Git, GitHub e Supabase. Il percorso mi ha insegnato anche a lavorare in gruppo in un contesto professionale.",
+    bar_oracle: "Avanzamento del percorso",
     certs_kicker: "Riconoscimenti", certs_title: "Attestati", certs_sub: "Clicca su un attestato per vederlo ingrandito.",
     cert_placeholder: "Foto dell'attestato",
     cert_1_title: "Corso Voice Art Dubbing · Anno 1",
@@ -438,7 +415,7 @@ const T = {
     cert_3_title: "Progetto Fisicamente 8", cert_3_meta: "Secondo anno ITIS",
     footer_line: "© 2026 · Roma",
     meta_remaining: "Mancano", meta_days: "giorni",
-    meta_inprogress: "In corso", meta_cisco_start: "Inizio previsto: novembre 2026",
+    meta_inprogress: "In corso",
     meta_school_range: "Fino al diploma, giugno 2028",
     meta_voice_range: "Fino a giugno 2027",
     locale: "it-IT"
@@ -454,7 +431,7 @@ const T = {
     cta_path: "My path", cta_certs: "See certificates", scroll: "Scroll",
     info_kicker: "About", info_title: "About me", info_name: "Federico Fabrizio",
     info_role: "Computer Science student",
-    info_text: "I'm in my fourth year at ITIS Enrico Fermi in Rome, in the computer science track. Alongside my studies I'm training in voice dubbing, and I see a natural link between my two passions: the precision and discipline of dubbing, with its work on timing, rhythm and listening, closely resemble the logic and structure of programming. This makes me versatile: I combine technical skills with strong communication and expressive ability. From November 2026 I'll also start the Cisco Introduction to Networks (ITN) course and an Oracle database course.",
+    info_text: "I'm in my fourth year at ITIS Enrico Fermi in Rome, in the computer science track. Alongside my studies I'm training in voice dubbing, and I see a natural link between my two passions: the precision and discipline of dubbing, with its work on timing, rhythm and listening, closely resemble the logic and structure of programming. This makes me versatile: I combine technical skills with strong communication and expressive ability. From November 2026 I'm also taking part in the school-to-work path «Hack The Future» with Oracle Academy: in my team I build a webapp and I handle the backend in Python, with Git, GitHub and Supabase. The path is also teaching me how to work in a team in a professional setting.",
     photo_placeholder: "Photo to be added",
     fact_name: "Name", fact_birth: "Date of birth", fact_birth_val: "25 December 2009",
     fact_city: "City", fact_school: "School", fact_year: "Year", fact_year_val: "4th year of high school",
@@ -473,14 +450,10 @@ const T = {
     edu_voice_where: "Voice Art · Rome, in person",
     course_link: "Visit the course website",
     bar_voice: "Course progress",
-    cisco_date: "From November 2026",
-    edu_cisco_title: "Cisco Introduction to Networks (ITN) course",
-    edu_cisco_text: "A Cisco Networking Academy course on the basics of networks and IT infrastructure, started through my school.",
-    bar_cisco: "Course progress",
-    oracle_date: "From November 2026",
-    edu_oracle_title: "Oracle Database Foundations course",
-    edu_oracle_text: "An introductory course to the fundamentals of relational databases, with a final qualification.",
-    bar_oracle: "Course progress",
+    oracle_date: "November 2026 – May 2027", oracle_where: "Oracle Italia · Rome",
+    edu_oracle_title: "School-to-work path «Hack The Future» · Oracle Academy",
+    edu_oracle_text: "A 20-hour school-to-work path with Oracle Academy and Diversity Opportunity, on the challenge «Tech for Change». In team 3, «The courage to take a stand», we are building a webapp for peer support against discrimination. I handle the backend with Python, Git, GitHub and Supabase. The path is also teaching me how to work in a team in a professional setting.",
+    bar_oracle: "Path progress",
     certs_kicker: "Recognition", certs_title: "Certificates", certs_sub: "Click a certificate to view it larger.",
     cert_placeholder: "Certificate photo",
     cert_1_title: "Voice Art Dubbing course · Year 1",
@@ -488,7 +461,7 @@ const T = {
     cert_3_title: "Fisicamente project 8", cert_3_meta: "Second year ITIS",
     footer_line: "© 2026 · Rome",
     meta_remaining: "Remaining", meta_days: "days",
-    meta_inprogress: "In progress", meta_cisco_start: "Expected start: November 2026",
+    meta_inprogress: "In progress",
     meta_school_range: "Until graduation, June 2028",
     meta_voice_range: "Until June 2027",
     locale: "en-GB"
@@ -569,12 +542,12 @@ function updateProgress() {
     const days = Math.max(0, Math.ceil((e - now) / 86400000));
     setBar("voice", p, `${t.meta_voice_range} · ${t.meta_remaining}: ${days} ${t.meta_days}`);
   }
-  // Cisco e Oracle: partono a novembre 2026
-  ["cisco", "oracle"].forEach(k => {
+  // Percorso FSL Oracle: novembre 2026 – maggio 2027
+  ["oracle"].forEach(k => {
     const s = dayMs(PROGRESS[k].start), e = dayMs(PROGRESS[k].end);
     const started = now >= s;
     const p = started ? clamp((now - s) / (e - s) * 100) : 0;
-    setBar(k, p, started ? t.meta_inprogress : t.meta_cisco_start);
+    setBar(k, p, started ? t.meta_inprogress : "");
   });
 }
 
