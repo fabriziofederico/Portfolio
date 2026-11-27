@@ -544,3 +544,15 @@ footer strong { color: var(--heading); }
   .lb-nav { width: 40px; height: 40px; }
   .facts { gap: 10px; }
 }
+
+/* ============ PIÙ INFORMAZIONI (apertura verso il basso) ============ */
+.more { margin-top: 12px; }
+.more summary {
+  list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+  color: var(--accent); font-weight: 600; font-size: 0.9rem;
+}
+.more summary::-webkit-details-marker { display: none; }
+.more summary .ico { transition: transform 0.25s ease; }
+.more[open] summary .ico { transform: rotate(180deg); }
+.more summary:hover { text-decoration: underline; text-underline-offset: 3px; }
+.more p { margin-top: 10px; }
